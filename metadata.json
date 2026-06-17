@@ -1,0 +1,6 @@
+{
+  "name": "Fire Fighter Guide",
+  "description": "বাংলাদেশ ফায়ার সার্ভিস ও সিভিল ডিফেন্সের কর্মকর্তাদের জন্য প্রশিক্ষণ ও কার্যদক্ষতা বাড়ানোর একটি পূর্ণাঙ্গ গাইড ও কুইজ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
